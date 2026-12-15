@@ -1,6 +1,6 @@
 # Primercado
 
-[Launch the demo](https://shun-planet.github.io/primercado/)
+[Launch the demo](https://shun-prime.github.io/primercado/)
 
 A multi-vendor marketplace where shoppers can search across goods, cooked meals and rental properties. The portfolio edition includes 38 sample listings and a browser-local cart.
 
